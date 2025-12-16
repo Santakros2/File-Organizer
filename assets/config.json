@@ -1,0 +1,31 @@
+{
+  "categories": {
+    "Images": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".svg", ".webp"],
+    "Videos": [".mp4", ".mkv", ".flv", ".mov", ".avi"],
+    "Music": [".mp3", ".wav", ".aac", ".flac"],
+    "Docs": [".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx", ".txt", ".md"],
+    "Archive": [".zip", ".rar", ".7z", ".tar", ".gz"],
+    "Programs": [".exe", ".msi", ".deb", ".rpm", ".iso"],
+    "Code": [".java", ".py", ".js", ".html", ".css", ".go"]
+  },
+
+  "default_folder": "Others",
+
+  "folders": [
+    "Images",
+    "Videos",
+    "Music",
+    "Docs",
+    "Archive",
+    "Programs",
+    "Code",
+    "Others",
+    "Folders"
+  ],
+
+  "settings": {
+    "watch_mode": false,
+    "log_enabled": true,
+    "workers": 5
+  }
+}
